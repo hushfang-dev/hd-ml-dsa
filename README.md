@@ -151,6 +151,10 @@ Pools: `hdmldsa.Pool` on the Signer side, `hdmldsa.PoolMPK.decode` on the Client
 
 The specification text is normative in English and licensed under CC BY 4.0.
 
+A working paper that motivates the construction, compares it with DilithiumRKS and rML-DSA, and
+reports pitfalls for signers: [`paper/HD-ML-DSA-paper-draft-3.md`](paper/HD-ML-DSA-paper-draft-3.md)
+(Y. Perin, draft 3, not peer-reviewed).
+
 ## Security model and limits
 
 The library implements what a conforming Signer and Client must check:
@@ -195,6 +199,7 @@ src/hdmldsa/ library
 tests/       test-vector and rejection tests, vectors/ holds the JSON files
 examples/    runnable end-to-end examples
 docs/        related work
+paper/       working paper (Markdown), CC BY 4.0
 scripts/     vector generators
 assets/      logo, banner, social preview
 ```
@@ -207,4 +212,4 @@ assets/      logo, banner, social preview
 - Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 - How this work relates to DilithiumRKS, rML-DSA and other constructions: [docs/related-work.md](docs/related-work.md).
 
-Code: [Apache License 2.0](LICENSE). Specification text in `spec/`: [CC BY 4.0](spec/LICENSE).
+Code: [Apache License 2.0](LICENSE). Specification text in `spec/` and the paper in `paper/`: [CC BY 4.0](paper/LICENSE).

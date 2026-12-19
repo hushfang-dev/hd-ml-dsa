@@ -9,6 +9,7 @@ All notable changes to this project are listed here. The format follows
 ### Added
 - Interoperability tests: signatures of derived keys checked by OpenSSL, PQClean and pycryptodome.
 - docs/related-work.md: comparison with published constructions.
+- paper/: working paper, draft 3, updated to specification Draft 0.5.
 - Examples: watch-only wallet with an offline signer, stealth payments.
 - Logo, banner and social preview image; README rewritten.
 - Security policy, contributing guide, citation file, issue and pull request templates.

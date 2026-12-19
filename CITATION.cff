@@ -7,7 +7,8 @@ abstract: >-
   KEM-seeded stealth profiles.
 type: software
 authors:
-  - name: "HD-ML-DSA contributors"
+  - family-names: "Perin"
+    given-names: "Yuri"
 version: "0.2.0"
 date-released: "2026-12-19"
 repository-code: "https://github.com/hushfang-dev/hd-ml-dsa"
