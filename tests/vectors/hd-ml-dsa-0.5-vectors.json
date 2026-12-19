@@ -1,0 +1,131 @@
+{
+ "seed": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+ "account": "m/44'/60'/0'",
+ "matrix_context": "HD-ML-DSA default",
+ "wallet": {
+  "account_fingerprint": "6b1a6ef0",
+  "mldsa65-pd4": {
+   "mpk_fingerprint": "719eb18b",
+   "descriptor *": "hdmldsa(mldsa65-pd4,[6b1a6ef0/44h/60h/0h/0h]mpk=719eb18be8ce545b05b1ea80cabcadd82bbba90523eb9a488e1754ab187c5682/*)#mgy0sxpt",
+   "descriptor 0": "hdmldsa(mldsa65-pd4,[6b1a6ef0/44h/60h/0h/0h]mpk=719eb18be8ce545b05b1ea80cabcadd82bbba90523eb9a488e1754ab187c5682/0)#legs7upg",
+   "psbt child 0 key": "fc0768646d6c64736100e7c36fef0a7657251f2e423049959e234e104fa728c7d74b0c12a5ebde92c31a",
+   "psbt child 0 value": "6b1a6ef02c0000803c000080000000800000008000000000719eb18be8ce545b05b1ea80cabcadd82bbba90523eb9a488e1754ab187c5682",
+   "psbt global mpk key": "fc0768646d6c64736101719eb18be8ce545b05b1ea80cabcadd82bbba90523eb9a488e1754ab187c5682",
+   "descriptor * ctx=test": "hdmldsa(mldsa65-pd4,ctx=74657374,[6b1a6ef0/44h/60h/0h/0h]mpk=6aa7604ecd7264a5e4f206e3a709b66419272bca0fa4884c8ba192f0d601ec6a/*)#9avf336l"
+  },
+  "mldsa65-pdn4": {
+   "mpk_fingerprint": "ab945b7b",
+   "descriptor *": "hdmldsa(mldsa65-pdn4,[6b1a6ef0/44h/60h/0h/0h]mpk=ab945b7b499962e8bc479da1a9bb189b002d942a8c41f1c2d14a61c98cc5516b/*)#0juy3knt",
+   "descriptor 0": "hdmldsa(mldsa65-pdn4,[6b1a6ef0/44h/60h/0h/0h]mpk=ab945b7b499962e8bc479da1a9bb189b002d942a8c41f1c2d14a61c98cc5516b/0)#jpehv446",
+   "psbt child 0 key": "fc0768646d6c64736100891a032eae3ebed82dc31140bf33139738abbba3643b70e333a03484c9da9ce1",
+   "psbt child 0 value": "6b1a6ef02c0000803c000080000000800000008000000000ab945b7b499962e8bc479da1a9bb189b002d942a8c41f1c2d14a61c98cc5516b",
+   "psbt global mpk key": "fc0768646d6c64736101ab945b7b499962e8bc479da1a9bb189b002d942a8c41f1c2d14a61c98cc5516b"
+  },
+  "mldsa87-pd4": {
+   "mpk_fingerprint": "28c2aa3a",
+   "descriptor *": "hdmldsa(mldsa87-pd4,[6b1a6ef0/44h/60h/0h/0h]mpk=28c2aa3a19b0f05ba7e16edf2e33475bc75a826197bc84b1ea39447a8dd97dfa/*)#w5jknf60",
+   "descriptor 0": "hdmldsa(mldsa87-pd4,[6b1a6ef0/44h/60h/0h/0h]mpk=28c2aa3a19b0f05ba7e16edf2e33475bc75a826197bc84b1ea39447a8dd97dfa/0)#297fan6v",
+   "psbt child 0 key": "fc0768646d6c6473610017850edd6ef1745c068bd5486f81e6881fa45f55316687d263b14811d3584163",
+   "psbt child 0 value": "6b1a6ef02c0000803c00008000000080000000800000000028c2aa3a19b0f05ba7e16edf2e33475bc75a826197bc84b1ea39447a8dd97dfa",
+   "psbt global mpk key": "fc0768646d6c6473610128c2aa3a19b0f05ba7e16edf2e33475bc75a826197bc84b1ea39447a8dd97dfa"
+  },
+  "mldsa87-pdn4": {
+   "mpk_fingerprint": "a3ec09d5",
+   "descriptor *": "hdmldsa(mldsa87-pdn4,[6b1a6ef0/44h/60h/0h/0h]mpk=a3ec09d56ff67d4deb5756da320dc7e88f48846db95cd023fddd245450e530d3/*)#5emvz3ys",
+   "descriptor 0": "hdmldsa(mldsa87-pdn4,[6b1a6ef0/44h/60h/0h/0h]mpk=a3ec09d56ff67d4deb5756da320dc7e88f48846db95cd023fddd245450e530d3/0)#f27lljzp",
+   "psbt child 0 key": "fc0768646d6c64736100cb7192fee23528bdac5fe00d0a11b058f4b246c39c87a2fa5ac9773c23a2b2a8",
+   "psbt child 0 value": "6b1a6ef02c0000803c000080000000800000008000000000a3ec09d56ff67d4deb5756da320dc7e88f48846db95cd023fddd245450e530d3",
+   "psbt global mpk key": "fc0768646d6c64736101a3ec09d56ff67d4deb5756da320dc7e88f48846db95cd023fddd245450e530d3"
+  }
+ },
+ "stealth": {
+  "mldsa65-pd4s": {
+   "address": {
+    "len": 5652,
+    "sha256": "94d17af3ebd70d02e6cefb34daa89f5bc6ce8b3799af48fecf010db75add7693"
+   },
+   "ek_sha256": "a880f2c7b8af6806382093253783a17b4a8398a44b64b62a3691bd413964ffaa",
+   "ct_sha256": "347f49200dfd7089f69291bc4d2bb5fc03fd197e814f3dd2595704962374a361",
+   "view_tag": "a4",
+   "pk 0": "c5b599a314857e85fe9f2766a1cf839a999034d3c4fd45ecdce2ac8c52679f21",
+   "pk 1": "2603d555c5b7b33a3b2a6308b4d6ff9ac26d234b1dbe8f376db336b226552bdd",
+   "sig 0 msg": {
+    "sha256": "4311d9e320edb261c08cbd2c0185544be8c4e0fc45007d08e1a79446fc397cba",
+    "iterations": 27
+   }
+  },
+  "mldsa65-pdn4s": {
+   "address": {
+    "len": 5652,
+    "sha256": "0bb5185ccf9bec4afeb7ea713de21472692d29579e7e3bf8919f2e7d19c07e1e"
+   },
+   "ek_sha256": "b5bd9d5fdc785ee69ea16fa75c9a1c98057a635a9ceeb53c5d45d941230b2c8c",
+   "ct_sha256": "6e662fdd2940d015c7396b112b9a6139e24eebf3b206c96d4b06861c5a1d702d",
+   "view_tag": "72",
+   "pk 0": "845c9ae81b02d458f7d42ccdbdee82a1d6ddca9ac3d0879de9c2e4af08bbd832",
+   "pk 1": "714fa1899e38a1ab022015b37115928f6d18f2fd97cd2f098a21825a88380ccf",
+   "sk 0": "80710584ad622dc2791922c62f3cda84fa16329fb9b84de222f08401186eed00",
+   "sig 0 msg": {
+    "sha256": "c13cb2e00371997b2f6e51b4f21f9212c6d0b7fcd7e2314ba72769d3137961a2",
+    "iterations": 3
+   }
+  },
+  "mldsa87-pd4s": {
+   "address": {
+    "len": 7508,
+    "sha256": "61491983b4420db1fc5e62316202c20ce644add5c440f3281864b05cfd8489c0"
+   },
+   "ek_sha256": "100c82a65b2b309af8fde3b96c0f87d8a491c37e20cbf546dd4b25f24cdde3eb",
+   "ct_sha256": "71c69c9e0c186bfd40d75558cf52cd1794b4393d58832bb4c4861a2d73044deb",
+   "view_tag": "c7",
+   "pk 0": "9703abc85a7f6a47b972ed82b9e610a0a963d554f25ff1a52ac193b1d6dd7bff",
+   "pk 1": "0fd5c5e55d2445f831b2cee65ca1a468d72aeb8790bd332db7523d4483e34eb3",
+   "sig 0 msg": {
+    "sha256": "b77f4af18fca655e43735ce2bbd370f94d46c68915137b2044075d0992cd132f",
+    "iterations": 2
+   }
+  },
+  "mldsa87-pdn4s": {
+   "address": {
+    "len": 7508,
+    "sha256": "8c47166581c9eefaa6f9b768820ff324a04467cb4acfd6a39b9bc3af6d109adf"
+   },
+   "ek_sha256": "dbb62c80c764b98c4be2a5faaeb247a2b974060a944fffa346f386b7f04ef0cc",
+   "ct_sha256": "d251c6d6e4b03d9808ae5bbf550fc38f8a564a17210d5fedc6920fbe30317e7b",
+   "view_tag": "3c",
+   "pk 0": "fef84672644239d2c6781c58555696562cee3c72b390662d071e8b94af36ec5b",
+   "pk 1": "c09bc1a2b88b4ebfec222bb205798898db1c304d048281e1f2590a9fabf42854",
+   "sk 0": "243d8b568fda74a1986e81037786fd54494d2d0d54a30b8f8e888bf188b8f103",
+   "sig 0 msg": {
+    "sha256": "651b41dd8019f7f1a83fcc691f62e2c4a8ad5778060f59e1aab1219b51edb5eb",
+    "iterations": 8
+   }
+  }
+ },
+ "shares": {
+  "mldsa65-pdn4 2-of-3": {
+   "parties": [
+    1,
+    3
+   ],
+   "child 0' /0 reconstructed": true,
+   "sk 0'/0": "029c2cff025004f55fb42abe71f36e8cc11c78132242125f56298c50bfea4e0c"
+  },
+  "mldsa87-pdn4 3-of-5": {
+   "parties": [
+    2,
+    4,
+    5
+   ],
+   "child 0' /0 reconstructed": true,
+   "sk 0'/0": "8d8dc57e523f9cf2e1c8e51a58534de90ea2f725ba8374bc6ed79b243a1d1450"
+  },
+  "mldsa65-pd4 2-of-3": {
+   "parties": [
+    2,
+    3
+   ],
+   "child 0' /0 reconstructed": true
+  }
+ }
+}

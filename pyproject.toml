@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hd-ml-dsa"
+version = "0.2.0"
+description = "HD-ML-DSA: hierarchical deterministic ML-DSA keys with non-hardened derivation (research draft 0.5)"
+readme = "README.md"
+requires-python = ">=3.14"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+keywords = ["post-quantum", "ML-DSA", "FIPS 204", "HD wallet", "key derivation"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Security :: Cryptography",
+]
+# Pinned: hdmldsa calls internals of dilithium-py (ExpandS, ExpandA, KeyGen_internal).
+dependencies = [
+    "dilithium-py==1.5.1",
+    "kyber-py==1.2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/hushfang-dev/hd-ml-dsa"
+Specification = "https://github.com/hushfang-dev/hd-ml-dsa/blob/main/spec/HD-ML-DSA-draft-0.5.md"
+Issues = "https://github.com/hushfang-dev/hd-ml-dsa/issues"
+Changelog = "https://github.com/hushfang-dev/hd-ml-dsa/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+slhdsa = ["slh-dsa==0.2.5"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8", "slh-dsa==0.2.5"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hdmldsa"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: long-running vector checks (pools, mode T4)"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]

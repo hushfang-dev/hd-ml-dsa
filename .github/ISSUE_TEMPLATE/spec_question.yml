@@ -1,0 +1,28 @@
+name: Specification question or review
+description: A question, an ambiguity or a flaw in the specification text.
+labels: [spec]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Section
+      placeholder: "e.g. §9.5, Annex A.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Question
+        - Ambiguity or inconsistency
+        - Possible flaw in a security argument
+        - Editorial
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+    validations:
+      required: true

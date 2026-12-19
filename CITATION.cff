@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "HD-ML-DSA: Hierarchical Deterministic ML-DSA Keys with Non-Hardened Derivation"
+abstract: >-
+  A specification and reference implementation of hierarchical deterministic key derivation for
+  ML-DSA (FIPS 204) with non-hardened (public) derivation, signature budgets, a wallet layer and
+  KEM-seeded stealth profiles.
+type: software
+authors:
+  - name: "HD-ML-DSA contributors"
+version: "0.2.0"
+date-released: "2026-12-19"
+repository-code: "https://github.com/hushfang-dev/hd-ml-dsa"
+license: Apache-2.0
+keywords:
+  - post-quantum cryptography
+  - ML-DSA
+  - FIPS 204
+  - hierarchical deterministic wallets
+  - key derivation
+  - stealth addresses

@@ -1,0 +1,35 @@
+name: Bug report
+description: The library behaves differently from the specification or crashes.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report vulnerabilities here. Use private reporting, see SECURITY.md.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Code or inputs (test seeds only, never real keys).
+      render: python
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Specification section
+      placeholder: "e.g. §5.3 or Annex E.2"
+  - type: input
+    id: version
+    attributes:
+      label: Library version and Python version
+      placeholder: "hd-ml-dsa 0.2.0, Python 3.14.x"
+    validations:
+      required: true
