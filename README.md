@@ -181,7 +181,10 @@ The tests reproduce every value of spec section 13: §13.1–13.6 from
 [`hd-ml-dsa-0.4-vectors.json`](tests/vectors/hd-ml-dsa-0.4-vectors.json) (plus the SLH-DSA and
 tree v1 rows of §13.2) and §13.8–13.10 from
 [`hd-ml-dsa-0.5-vectors.json`](tests/vectors/hd-ml-dsa-0.5-vectors.json), check every rejection
-case of §13.7 and §13.10, and run the examples. `scripts/gen_vectors.py` and
+case of §13.7 and §13.10, and run the examples. `tests/test_interop.py` checks signatures of
+child, stealth and leaf keys with three verifiers that share no code with this library (OpenSSL
+through `cryptography`, PQClean through `pqcrypto`, and pycryptodome); install them with
+`uv sync --group interop`. CI runs all of them. `scripts/gen_vectors.py` and
 `scripts/gen_vectors_05.py` regenerate both vector files byte for byte.
 
 ## Project layout
@@ -191,6 +194,7 @@ spec/        specification text (Markdown), CC BY 4.0
 src/hdmldsa/ library
 tests/       test-vector and rejection tests, vectors/ holds the JSON files
 examples/    runnable end-to-end examples
+docs/        related work
 scripts/     vector generators
 assets/      logo, banner, social preview
 ```
@@ -201,5 +205,6 @@ assets/      logo, banner, social preview
 - Report vulnerabilities privately: see [SECURITY.md](SECURITY.md).
 - To cite this work, use [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
 - Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+- How this work relates to DilithiumRKS, rML-DSA and other constructions: [docs/related-work.md](docs/related-work.md).
 
 Code: [Apache License 2.0](LICENSE). Specification text in `spec/`: [CC BY 4.0](spec/LICENSE).
